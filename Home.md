@@ -1,8 +1,8 @@
-what is the game a flappy bird type game
+what is the game: a platformer
 
-how do you win/lose no win or lose the player just tries to get a better high score
+how do you win/lose: make it to the end or fall to your death
 
-what keys are used to play spacebar
+what keys are used to play: w a s d
 
 what vars , constants and functions are needed
 
