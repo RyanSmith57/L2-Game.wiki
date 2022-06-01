@@ -1,6 +1,6 @@
-what is the game: a platformer
+what is the game: 
 
-how do you win/lose: make it to the end or fall to your death
+how do you win/lose: 
 
 what keys are used to play: w a s d
 
