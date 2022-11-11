@@ -10,9 +10,9 @@ what vars , constants and functions are needed
 
 EnemyMove
 
-//forEach loop through enemies array moving changing x and y pos
+//enemy moves left
 
-// if enemy is out of bottom edge of canvas then move back to top and move down the screen again
+// if enemy is out of left border go back to right side
 
 // if touching player then set gamerun to false
 
