@@ -99,4 +99,8 @@ When building the program the initial planning helped set the larger targets / n
 FEEDBACK:
 tester said end screens were lackluster so I changed them to be more vibrant and visually appealing
 
+Error Testing:
+![image](https://user-images.githubusercontent.com/80649729/203434789-cdb70ba9-9ffe-4ad3-a06c-427f6bc7a9c5.png)
+I used the JavaScript validator provided and my code was shown to have one error.
+
 
